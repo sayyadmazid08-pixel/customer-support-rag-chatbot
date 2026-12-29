@@ -1,0 +1,33 @@
+# Customer Support Chatbot using RAG
+
+## Project Description
+An AI-powered Customer Support Chatbot that uses Retrieval Augmented Generation (RAG) to answer questions from uploaded PDF and TXT documents.
+
+## Technologies Used
+- Python
+- Streamlit
+- LangChain
+- Ollama
+- ChromaDB
+- Llama 3.2
+- Nomic Embed Text
+
+## Features
+- Upload PDF and TXT files
+- Process and store documents
+- Retrieve relevant information
+- Generate answers using LLM
+- Interactive Streamlit interface
+
+## How to Run
+
+1. Install the required libraries:
+   `pip install -r requirements.txt`
+
+2. Start Ollama and ensure the required models are available.
+
+3. Run the application:
+   `python -m streamlit run app.py`
+
+## Author
+Created as a Customer Support RAG Chatbot project.
